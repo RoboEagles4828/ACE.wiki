@@ -9,13 +9,7 @@ gradlew               (Windows)
 
 Not working? Try `gradlew.bat` for Windows.
 
-## 2. To setup WPILib, run:
-```
-gradlew       wpi     (Windows)
-./gradlew     wpi     (Mac/Linux/UNIX)
-```
-
-## 3. To setup your workspace, do the following:
+## 2. To setup your workspace, do the following:
 ### For IntelliJ IDEA:
 ```
 gradlew     idea    (Windows)
@@ -28,12 +22,10 @@ Open the .ipr file in IntelliJ, or double click to open it
 gradlew     eclipse (Windows)
 ./gradlew   eclipse (Mac/Linux/UNIX)
 ```
-
-
 #### Dependencies aren't loaded?
 Dependencies are located in '${USERHOME}/wpilib/extracted/library/'Try adding them manually.
 
-## 4. To deploy code to the RoboRIO, do the following:
+## 3. To deploy code to the RoboRIO, do the following:
 1. Check all settings in build.gradle are accurate
 2. Make sure you are connected to the same network as the RIO
 3. Run the following command
@@ -42,7 +34,7 @@ gradlew     deploy  (Windows)
 ./gradlew   deploy  (Mac/Linux/UNIX)
 ```
 
-## 5. To restart robot code:
+## 4. To restart robot code:
 Restarting Robot Code is to restart the user program on the RoboRIO without turning off the RoboRIO itself. This is handy for deploys.
     To do so, run:
 ```
@@ -50,7 +42,7 @@ gradlew     restart  (Windows)
 ./gradlew   restart  (Mac/Linux/UNIX)
 ```
 
-## 6. To reboot the RoboRIO:
+## 5. To reboot the RoboRIO:
 Rebooting means to completely restart the RoboRIO, not just the code on it.
 To do so, run:
 ```
@@ -58,7 +50,7 @@ gradlew     reboot  (Windows)
 ./gradlew   reboot  (Mac/Linux/UNIX)
 ```
 
-## 7. To clean the code on the RoboRIO:
+## 6. To clean the code on the RoboRIO:
 To clean the code on the RIO means to remove the java file already presenton the RIO. This is useful for debugging. To do so, run:
 ```
 gradlew     cleanRIO  (Windows)
