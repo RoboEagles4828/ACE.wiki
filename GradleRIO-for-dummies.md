@@ -1,4 +1,4 @@
-# HOW TO GRADLERIO:
+# How To GradleRIO:
 Note: Make sure your terminal/command prompt is in the same directory as the gradlew/gradlew.bat files...
 
 ## 1. To run gradle, type:
