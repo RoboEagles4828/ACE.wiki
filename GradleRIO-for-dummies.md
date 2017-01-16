@@ -15,15 +15,14 @@ Not working? Try `gradlew.bat` for Windows.
 gradlew     idea    (Windows)
 ./gradlew   idea    (Mac/Linux/UNIX)
 ```
-Open the .ipr file in IntelliJ, or double click to open it
+Open the .ipr file in IntelliJ, or double click to open it. After it opens there should be a popup about an unimported gradle project in the bottom right. Click import and ok, and it should be set up.
 
 ### For Eclipse:
 ```
 gradlew     eclipse (Windows)
 ./gradlew   eclipse (Mac/Linux/UNIX)
 ```
-#### Dependencies aren't loaded?
-Dependencies are located in '${USERHOME}/wpilib/extracted/library/'Try adding them manually.
+Import the directory as a Gradle project.
 
 ## 3. To deploy code to the RoboRIO, do the following:
 1. Check all settings in build.gradle are accurate
