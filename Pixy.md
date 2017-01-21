@@ -8,6 +8,8 @@ More information can be found [here](http://www.cmucam.org/projects/cmucam5).
 4. Lower camera brightness to 26
 5. Set exposure to 52738
 6. Set white balance to 8017984
+7. Pan Servo: `rcs_setPos(1,400)`
+8. Tilt Servo: `rcs_setPos(1,700)`
 
 #Commands
 * get white balance : `cam_getWBV()`
